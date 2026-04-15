@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DesignCapture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">DC</div>
+            <h1>DesignCapture</h1>
+        </div>
+        <div class="badge">Pro</div>
+    </header>
+
+    <div id="loading" class="loading-state">
+        <div class="spinner"></div>
+        <p>ページを解析中...</p>
+    </div>
+
+    <main id="data-container" style="display: none;">
+        <section class="section">
+            <div class="section-header">
+                <h2>Extracted Colors</h2>
+            </div>
+            <div id="color-grid" class="color-grid"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h2>Web Fonts</h2>
+            </div>
+            <div id="font-list" class="font-list"></div>
+        </section>
+
+        <!-- Affiliate CTA Container -->
+        <a href="#" class="premium-cta" id="affiliate-link" target="_blank" rel="noopener noreferrer">
+            <div class="cta-content">
+                <span class="cta-tag">スポンサー</span>
+                <p class="cta-text">直受け・高単価なフロントエンド案件を探すなら <strong>[エージェント名]</strong>（平均月収80万円〜）</p>
+            </div>
+            <div class="cta-arrow">→</div>
+        </a>
+    </main>
+
+    <div id="toast" class="toast">コピーしました！</div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

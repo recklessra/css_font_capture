@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "DesignCapture - CSS & Web Font キャプチャター",
+  "version": "1.0.0",
+  "description": "閲覧中のWebページからカラーパレットと使用フォントを瞬時に抽出し、クリップボードにコピーします。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon_16.png",
+      "48": "icon_48.png",
+      "128": "icon_128.png"
+    }
+  },
+  "icons": {
+    "16": "icon_16.png",
+    "48": "icon_48.png",
+    "128": "icon_128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}

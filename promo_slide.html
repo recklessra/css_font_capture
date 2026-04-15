@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DesignCapture プロモスライド</title>
+<style>
+    body { margin: 0; background: #e0e5ec; font-family: 'Inter', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+    .slide { width: 1280px; height: 720px; background: linear-gradient(135deg, #f6f9fc, #ffffff); border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 40px 60px; box-sizing: border-box; }
+    .header-area { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; }
+    .titles { flex: 1; }
+    .title { font-size: 48px; font-weight: 800; color: #32325d; margin-bottom: 12px; line-height: 1.2; letter-spacing: -1px; }
+    .subtitle { font-size: 24px; color: #6772e5; font-weight: 600; }
+    
+    .content-area { display: flex; gap: 40px; flex: 1; position: relative; }
+    .comparison { display: flex; flex-direction: column; gap: 20px; flex: 1; justify-content: center;}
+    .box { padding: 24px 30px; border-radius: 16px; position: relative; }
+    .box-bad { background: rgba(255, 100, 100, 0.05); border: 2px dashed #ffb3b3; }
+    .box-good { background: rgba(103, 114, 229, 0.08); border: 2px solid #6772e5; box-shadow: 0 10px 30px rgba(103, 114, 229, 0.15); }
+    .box-title { font-size: 24px; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; }
+    .box-bad .box-title { color: #e63946; }
+    .box-good .box-title { color: #6772e5; }
+    .list { list-style: none; padding: 0; margin: 0; font-size: 20px; color: #525f7f; line-height: 1.5; }
+    .list li { margin-bottom: 8px; }
+    .list li::before { content: "✓ "; font-weight: bold; }
+    .box-bad .list li::before { content: "× "; color: #e63946; }
+    .box-good .list li::before { color: #6772e5; }
+    .tag { position: absolute; top: -14px; right: 20px; background: #6772e5; color: white; padding: 6px 14px; border-radius: 30px; font-weight: bold; font-size: 16px; }
+    
+    .visual-area { flex: 0.8; display: flex; justify-content: center; align-items: center; position: relative; }
+    .mockup-container { width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; position: relative; transform: scale(0.9); }
+    .popup-mockup { width: 340px; height: 460px; background: white; border-radius: 12px; box-shadow: 0 24px 48px rgba(50,50,93,0.15), 0 8px 16px rgba(0,0,0,0.08); border: 1px solid #e6ebf1; display: flex; flex-direction: column; overflow: hidden; position: relative; z-index: 2; }
+    .mock-header { height: 50px; border-bottom: 1px solid #e6ebf1; display: flex; align-items: center; padding: 0 16px; background: #fff; gap: 10px; }
+    .mock-logo { width: 20px; height: 20px; background: linear-gradient(135deg, #6772e5, #8f6ed5); border-radius: 4px; }
+    .mock-title { width: 120px; height: 14px; background: #e6ebf1; border-radius: 4px; }
+    .mock-body { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 16px; background: #f6f9fc; }
+    .mock-section-title { width: 80px; height: 10px; background: #d3dce6; border-radius: 4px; }
+    .mock-color-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .mock-color { aspect-ratio: 1; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); border: 1px solid rgba(0,0,0,0.05); }
+    .mock-font-box { height: 40px; background: white; border-radius: 8px; border: 1px solid #e6ebf1; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+    
+    .bg-blob-1 { position: absolute; width: 300px; height: 300px; background: #6772e5; border-radius: 50%; filter: blur(80px); opacity: 0.15; top: 100px; right: 50px; z-index: 1; }
+    .bg-blob-2 { position: absolute; width: 250px; height: 250px; background: #ff7eb3; border-radius: 50%; filter: blur(80px); opacity: 0.1; bottom: 50px; right: 200px; z-index: 1; }
+</style>
+</head>
+<body>
+    <div class="slide">
+        <div class="header-area">
+            <div class="titles">
+                <h1 class="title">インスピレーションを、1秒でコードに。</h1>
+                <div class="subtitle">DesignCapture - デザイナー＆エンジニアのための機能特化ツール</div>
+            </div>
+        </div>
+        
+        <div class="content-area">
+            <div class="comparison">
+                <div class="box box-bad">
+                    <div class="box-title">BEFORE (既存ツール)</div>
+                    <ul class="list">
+                        <li>UIが古くモチベーションが下がる</li>
+                        <li>不要な情報が多く目的の色が埋もれる</li>
+                        <li>RGBA等、即座にコピーしづらい形式</li>
+                    </ul>
+                </div>
+                
+                <div class="box box-good">
+                    <div class="tag">NEW!</div>
+                    <div class="box-title">AFTER (DesignCapture)</div>
+                    <ul class="list">
+                        <li>Stripe風の洗練されたモダンUI</li>
+                        <li>本当に使われている色・フォントに厳選</li>
+                        <li>HEX・CSSでのワンクリック即コピー機能</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="visual-area">
+                <div class="bg-blob-1"></div>
+                <div class="bg-blob-2"></div>
+                <div class="mockup-container">
+                    <div class="popup-mockup">
+                        <div class="mock-header">
+                            <div class="mock-logo"></div>
+                            <div class="mock-title"></div>
+                        </div>
+                        <div class="mock-body">
+                            <div class="mock-section-title"></div>
+                            <div class="mock-color-grid">
+                                <div class="mock-color" style="background:#6772e5;"></div>
+                                <div class="mock-color" style="background:#ff7eb3;"></div>
+                                <div class="mock-color" style="background:#32325d;"></div>
+                                <div class="mock-color" style="background:#ffffff;"></div>
+                                <div class="mock-color" style="background:#24b47e;"></div>
+                                <div class="mock-color" style="background:#f6f9fc;"></div>
+                                <div class="mock-color" style="background:#e6ebf1;"></div>
+                                <div class="mock-color" style="background:#8f6ed5;"></div>
+                            </div>
+                            <div class="mock-section-title" style="margin-top:10px;"></div>
+                            <div class="mock-font-box"></div>
+                            <div class="mock-font-box"></div>
+                            <div class="mock-font-box"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
